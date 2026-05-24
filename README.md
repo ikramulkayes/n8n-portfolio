@@ -474,7 +474,7 @@ Automated free trial email onboarding:
 
 - Currently AI Engineer at a Canadian AI startup
 - 2.5+ years building production AI systems for international clients
-- Published NLP researcher (ACL Rolling Review)
+- NLP researcher with paper under review at ACL Rolling Review
 - Expertise: n8n, Retell AI, RAG, LangChain, OpenAI, FastAPI, Docker
 
 **Contact:** ikramul.kayes@gmail.com | [LinkedIn](https://linkedin.com/in/md-ikramul-kayes-753674214) | [GitHub](https://github.com/ikramulkayes)
